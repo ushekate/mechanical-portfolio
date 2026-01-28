@@ -1,3 +1,4 @@
+"use client";
 import { connectDB } from "@/lib/mongodb";
 import Contact from "@/models/Contact";
 
